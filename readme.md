@@ -1,4 +1,4 @@
-# CodeMeet
+# CodeMeet Project
 
 CodeMeet is a full-stack collaborative coding interview platform with:
 
@@ -212,4 +212,4 @@ ISC
 
 ## Repository
 
-`https://github.com/realACO/CodeMeet`
+`https://github.com/mukul656/Code-Meet`
